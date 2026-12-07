@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متن | MATN للخدمات البحثية والأكاديمية</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f4f4;color:#222;overflow-x:hidden;line-height:1.8}
+a{text-decoration:none;color:inherit}
+header{background:#fff;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid #0b2a4a}
+.menu-btn{width:48px;height:48px;background:#0b2a4a;color:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:26px;cursor:pointer;flex-shrink:0;border:2px solid #f2c14e}
+.logo-box{display:flex;align-items:center;gap:8px}
+.logo-box img{width:56px;height:56px;object-fit:cover;background:#f8f4ec;border-radius:50%;border:2px solid #0b2a4a}
+.logo-box b{font-size:18px;color:#0b2a4a;line-height:1.2}
+.logo-box span{font-size:11px;color:#777;display:block}
+.footer-logo{display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:10px}
+.footer-logo img{width:90px;height:90px;object-fit:cover;background:#f8f4ec;border-radius:50%;border:2px solid #f2c14e}
+.footer-logo b{font-size:18px;color:#fff}
+.footer-logo span{font-size:12px;color:#ddd;display:block}
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:98}
+.overlay.show{display:block}
+.sidebar{position:fixed;top:0;right:-280px;width:270px;height:100%;background:#fff;z-index:99;padding:20px 16px;transition:.3s;overflow-y:auto}
+.sidebar.open{right:0}
+.sidebar .close{font-size:20px;background:#0b2a4a;color:#fff;border:none;width:36px;height:36px;border-radius:8px;cursor:pointer;float:left}
+.sidebar a{display:block;padding:12px 10px;border-bottom:1px solid #eee;font-size:16px;color:#222}
+.sidebar .sub{font-size:14px;padding-right:22px;color:#555;background:#f8f9fa}
+.sidebar .cta{background:#f2c14e;color:#000;text-align:center;border-radius:10px;font-weight:bold;margin-top:16px;border:none}
+.hero-img{width:100%;display:block}
+.hero-btn{text-align:center;background:#fff;padding:16px}
+.btn{display:inline-block;background:#0b2a4a;color:#fff;padding:13px 30px;border-radius:30px;font-weight:bold;font-size:17px}
+.btn-green{background:#25D366;color:#fff;margin-right:8px}
+.btn-yellow{background:#f2c14e;color:#000}
+section{background:#fff;margin:14px;padding:22px 16px;border-radius:16px}
+section h3{color:#0b2a4a;font-size:21px;margin-bottom:6px;text-align:center}
+section .sub{text-align:center;color:#666;font-size:14px;margin-bottom:14px}
+ul{list-style:none}
+ul li{background:#f1f6f9;padding:11px 12px;border-radius:10px;margin-bottom:8px;font-size:15px}
+.numbers{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center}
+.numbers div{aspect-ratio:1/1;border-radius:50%;background:#fff;border:2px solid #0b2a4a;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px}
+.numbers b{font-size:24px;display:block;color:#0b2a4a;line-height:1.2}
+.numbers span{font-size:13px;color:#666;line-height:1.4}
+.card{background:#f8f9fa;padding:16px;border-radius:14px;margin-bottom:12px;text-align:center}
+.card b{font-size:17px;color:#0b2a4a;display:block}
+.card p{font-size:14px;color:#555;margin-top:6px}
+.card a{color:#0b2a4a;font-weight:bold;font-size:14px}
+.step{display:flex;gap:12px;margin-bottom:14px;align-items:flex-start}
+.step .num{width:46px;height:46px;min-width:46px;background:#0b2a4a;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.step b{display:block;color:#0b2a4a}
+.step p{font-size:13px;color:#555}
+.testi{background:#f9f9f9;padding:16px;border-radius:14px;margin-bottom:12px;text-align:center}
+.testi b{color:#0b2a4a}
+.cta-box{background:#0b2a4a;color:#fff;text-align:center;padding:28px 16px;border-radius:14px;margin:14px}
+.faq details{background:#f8f9fa;padding:12px;border-radius:10px;margin-bottom:8px}
+.faq summary{font-weight:bold;color:#0b2a4a;cursor:pointer}
+.faq p{font-size:14px;color:#555;margin-top:8px}
+input,textarea,select{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-family:inherit;font-size:15px}
+.contact a{display:block;background:#25D366;color:#fff;padding:14px;border-radius:12px;margin-bottom:10px;font-weight:bold;text-align:center}
+.contact a.mail{background:#0b2a4a}
+footer{background:#0b2a4a;color:#fff;padding:22px 16px;text-align:center;font-size:14px}
+footer a{display:block;color:#ddd;margin:5px 0}
+.wa-float{position:fixed;bottom:18px;left:16px;width:56px;height:56px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:60}
+</style>
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<div class="sidebar" id="sidebar">
+<button class="close" id="closeBtn">✕</button>
+<div class="logo-box"><img src="logo.png" alt="متن"><div><b>متن | MATN</b><span>للخدمات البحثية والأكاديمية</span></div></div>
+<a href="#home">الرئيسية</a>
+<a href="#about">من نحن</a>
+<a href="#services">الخدمات</a>
+<a class="sub" href="#services">البحث العلمي وكتابة الأبحاث</a>
+<a class="sub" href="#services">بحوث رسائل الماجستير</a>
+<a class="sub" href="#services">بحوث رسائل الدكتوراه</a>
+<a class="sub" href="#services">التحليل الإحصائي والبيانات</a>
+<a class="sub" href="#services">النشر العلمي</a>
+<a class="sub" href="#services">مشاريع التخرج</a>
+<a href="#why">لماذا تختار متن؟</a>
+<a href="#steps">خطوات العمل</a>
+<a href="#reviews">آراء عملائنا</a>
+<a href="#blog">المدونة</a>
+<a href="#faq">الأسئلة الشائعة</a>
+<a href="#privacy">السرية والجودة</a>
+<a href="#contact">تواصل معنا</a>
+<a class="cta" href="mailto:info@matn.com?subject=طلب خدمة من موقع متن">اطلب خدمتك الآن</a>
+</div>
+<header>
+<div class="logo-box"><img src="logo.png" alt="متن"><div><b>متن | MATN</b><span>للخدمات البحثية والأكاديمية</span></div></div>
+<button class="menu-btn" id="menuBtn" type="button">☰</button>
+</header>
+<div id="home"><img class="hero-img" src="hero.jpg" alt="متن - وجهتك الأولى للتميز الأكاديمي"></div>
+<div class="hero-btn">
+<a class="btn btn-yellow" href="mailto:info@matn.com?subject=طلب خدمة من موقع متن">اطلب خدمتك الآن</a>
+<a class="btn btn-green" href="https://wa.me/966500463405">تواصل واتساب</a>
+</div>
+<section>
+<div class="numbers">
+<div><b>+1000</b><span>بحث ورسالة<br>منجزة</span></div>
+<div><b>5</b><span>سنوات<br>خبرة</span></div>
+<div><b>99%</b><span>رضا<br>العملاء</span></div>
+<div><b>100%</b><span>سرية<br>والتزام</span></div>
+</div>
+</section>
+<section id="about"><h3>شريكك الأكاديمي الموثوق</h3><p class="sub">من نحن؟</p>
+<p>نحن في متن نقدم خدمات أكاديمية متكاملة تشمل إعداد الأبحاث العلمية، ورسائل الماجستير والدكتوراه، والتحليل الإحصائي، والتدقيق اللغوي، والنشر في المجلات المحكمة، لطلاب الدراسات العليا والباحثين في اليمن والخليج والوطن العربي، بسرية تامة، ومنهجية علمية دقيقة، وإشراف أكاديمي متخصص، من الفكرة حتى المناقشة.</p></section>
+<section id="services"><h3>ما نقدمه لك</h3><p class="sub">خدمات شاملة لكل مرحلة دراسية وبحثية</p>
+<div class="card"><b>📚 البحث العلمي وكتابة الأبحاث</b><p>إعداد بحوث علمية متكاملة من الخطة حتى النتائج</p><a href="mailto:info@matn.com?subject=طلب خدمة: البحث العلمي">اطلب الخدمة ←</a></div>
+<div class="card"><b>🎓 بحوث رسائل الماجستير</b><p>دعم شامل من العنوان حتى المناقشة</p><a href="mailto:info@matn.com?subject=طلب خدمة: رسالة ماجستير">اطلب الخدمة ←</a></div>
+<div class="card"><b>🎓 بحوث رسائل الدكتوراه</b><p>دعم أكاديمي متقدم للتحليل والمناقشة</p><a href="mailto:info@matn.com?subject=طلب خدمة: رسالة دكتوراه">اطلب الخدمة ←</a></div>
+<div class="card"><b>📊 التحليل الإحصائي والبيانات</b><p>تحليل دقيق باستخدام SPSS و AMOS و SmartPLS</p><a href="mailto:info@matn.com?subject=طلب خدمة: التحليل الإحصائي">اطلب الخدمة ←</a></div>
+<div class="card"><b>✍️ التدقيق اللغوي والترجمة</b><p>تدقيق لغوي وتنسيق أكاديمي وترجمة احترافية</p><a href="mailto:info@matn.com?subject=طلب خدمة: التدقيق اللغوي">اطلب الخدمة ←</a></div>
+<div class="card"><b>🌍 كتابة ونشر الأبحاث العلمية</b><p>كتابة ونشر في المجلات المحكمة Q1 - Q3 و Scopus</p><a href="mailto:info@matn.com?subject=طلب خدمة: النشر العلمي">اطلب الخدمة ←</a></div>
+<div class="card"><b>📖 إعداد مشاريع التخرج</b><p>المساعدة في مشاريع التخرج والعروض التقديمية</p><a href="mailto:info@matn.com?subject=طلب خدمة: مشروع تخرج">اطلب الخدمة ←</a></div>
+</section>
+<section id="why"><h3>لماذا تختار متن؟</h3><ul><li>💡 فكرة قوية - فكرة أصيلة وقابلة للبحث</li><li>📖 معرفة عميقة - إشراف أكاديمي متخصص</li><li>⚙️ دقة - منهجية علمية دقيقة</li><li>🎓 تميز علمي - عمل يعكس جهودك وطموحاتك</li><li>🔒 سرية تامة - لا نشارك بياناتك</li></ul></section>
+<section id="steps"><h3>خطوات العمل معنا</h3><p class="sub">من الفكرة حتى المناقشة</p>
+<div class="step"><div class="num">01</div><div><b>تواصل معنا</b><p>أرسل طلبك عبر الإيميل أو واتساب</p></div></div>
+<div class="step"><div class="num">02</div><div><b>دراسة الطلب</b><p>نراجع طلبك ونحدد الخطة والتكلفة</p></div></div>
+<div class="step"><div class="num">03</div><div><b>تأكيد العمل</b><p>بعد موافقتك نبدأ مع الباحث المناسب</p></div></div>
+<div class="step"><div class="num">04</div><div><b>التنفيذ والمتابعة</b><p>نتابع معك التنفيذ أولاً بأول</p></div></div>
+<div class="step"><div class="num">05</div><div><b>التسليم والمراجعة</b><p>نسلم في الموعد مع التعديل حتى رضاك</p></div></div>
+</section>
+<section id="reviews"><h3>ماذا يقول عملاؤنا؟</h3><div class="testi">⭐⭐⭐⭐⭐<br>“ساعدوني في رسالتي من البداية حتى المناقشة، شغل دقيق وتواصل سريع”<br><b>د. محمد - باحث ماجستير</b></div><div class="testi">⭐⭐⭐⭐⭐<br>“التحليل الإحصائي كان دقيق جداً والتسليم قبل الموعد”<br><b>أ. سارة - باحثة دكتوراه</b></div></section>
+<div class="cta-box"><h3>ابدأ رحلتك البحثية اليوم</h3><p>سواء كنت في بداية فكرتك أو في مرحلة النشر، نحن هنا</p><a class="btn btn-yellow" href="mailto:info@matn.com?subject=طلب خدمة من موقع متن">اطلب الخدمة عبر الإيميل</a></div>
+<section id="blog"><h3>المدونة</h3><div class="card"><b>كيف تختار عنوان رسالتك؟</b><p>دليل عملي لاختيار عنوان قوي وقابل للبحث</p><a href="mailto:info@matn.com?subject=استفسار: عنوان الرسالة">اطلب الخدمة ←</a></div><div class="card"><b>أخطاء شائعة في التحليل الإحصائي</b><p>تجنب هذه الأخطاء لضمان قبول تحليلك</p><a href="mailto:info@matn.com?subject=استفسار: التحليل الإحصائي">اطلب الخدمة ←</a></div></section>
+<section id="faq" class="faq"><h3>الأسئلة الشائعة</h3>
+<details><summary>ما الخدمات التي يقدمها متن؟</summary><p>بحث علمي، رسائل ماجستير ودكتوراه، تحليل إحصائي، تدقيق لغوي، نشر علمي، مشاريع تخرج.</p></details>
+<details><summary>هل بياناتي سرية؟</summary><p>نعم، سرية تامة ولا نشارك بياناتك مع أي طرف ثالث.</p></details>
+<details><summary>كم يستغرق تنفيذ الطلب؟</summary><p>يعتمد على نوع الخدمة، ونحدد لك المدة قبل البدء ونلتزم بها.</p></details>
+<details><summary>هل تقدمون تعديلات؟</summary><p>نعم، تعديلات ومراجعات حتى الرضا الكامل.</p></details>
+</section>
+<section id="privacy"><h3>السرية والجودة</h3><ul><li>🔒 سرية تامة - لا نشارك بياناتك</li><li>✅ جودة مضمونة - مراجعة متعددة لكل عمل</li><li>📝 أصالة كاملة - التزام بالأمانة العلمية</li><li>🤝 تواصل مستمر حتى التسليم</li></ul></section>
+<section id="contact"><h3>تواصل معنا</h3>
+<form onsubmit="sendMail(event)">
+<input id="cName" type="text" placeholder="الاسم الكامل" required>
+<input id="cEmail" type="email" placeholder="البريد الإلكتروني" required>
+<select id="cService"><option>بحث علمي</option><option>رسالة ماجستير</option><option>رسالة دكتوراه</option><option>تحليل إحصائي</option><option>نشر علمي</option><option>مشروع تخرج</option></select>
+<textarea id="cMsg" rows="4" placeholder="اشرح طلبك بالتفصيل..."></textarea>
+<button style="width:100%;background:#0b2a4a;color:#fff;padding:14px;border:none;border-radius:10px;font-weight:bold;font-size:16px;cursor:pointer">إرسال عبر الإيميل</button>
+</form>
+<div class="contact" style="margin-top:16px">
+<a href="https://wa.me/966500463405">💬 تواصل عبر واتساب</a>
+<a class="mail" href="mailto:info@matn.com">✉️ info@matn.com</a>
+</div></section>
+<footer>
+<div class="footer-logo"><img src="logo.png" alt="متن"><div><b>متن | MATN</b><span>للخدمات البحثية والأكاديمية</span></div></div>
+<p>مركز متن للخدمات البحثية والأكاديمية</p>
+<a href="#services">خدماتنا</a>
+<a href="#about">من نحن</a>
+<a href="#blog">المدونة</a>
+<a href="#faq">الأسئلة الشائعة</a>
+<a href="#contact">تواصل معنا</a>
+<p style="margin-top:12px">واتساب: 966500463405 | إيميل: info@matn.com</p>
+<p>#متن_للخدمات_البحثية</p>
+<p>© 2026 متن MATN - جميع الحقوق محفوظة</p>
+</footer>
+<a class="wa-float" href="https://wa.me/966500463405">💬</a>
+<script>
+var sidebar=document.getElementById('sidebar');var overlay=document.getElementById('overlay');var menuBtn=document.getElementById('menuBtn');var closeBtn=document.getElementById('closeBtn');
+function openMenu(){sidebar.classList.add('open');overlay.classList.add('show');}
+function closeMenu(){sidebar.classList.remove('open');overlay.classList.remove('show');}
+menuBtn.addEventListener('click',openMenu);closeBtn.addEventListener('click',closeMenu);overlay.addEventListener('click',closeMenu);
+var links=sidebar.querySelectorAll('a');for(var i=0;i<links.length;i++){links[i].addEventListener('click',closeMenu);}
+function sendMail(e){e.preventDefault();var n=document.getElementById('cName').value;var em=document.getElementById('cEmail').value;var s=document.getElementById('cService').value;var m=document.getElementById('cMsg').value;var body='الاسم: '+n+'%0Aالبريد: '+em+'%0Aالخدمة: '+s+'%0A%0A'+m;window.location.href='mailto:info@matn.com?subject=طلب خدمة: '+s+'&body='+body;}
+</script>
+</body>
+</html>
