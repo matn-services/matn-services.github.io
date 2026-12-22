@@ -241,6 +241,7 @@ else location.href="mailto:matn.research.ye@gmail.com?subject="+encodeURICompone
 firebase.initializeApp({apiKey:"AIzaSyDbYBnWiYTRscrJTVoVo4sl53bCfOqBRIM",authDomain:"qalam-academic.firebaseapp.com",projectId:"qalam-academic",storageBucket:"qalam-academic.firebasestorage.app",messagingSenderId:"408813785703",appId:"1:408813785703:web:76457d9712e33ebed23ac2"});
 var db=firebase.firestore(),au=firebase.auth()
   db.collection("stats").doc("visits").set({count:firebase.firestore.FieldValue.increment(1)},{merge:true});
+  setTimeout(function(){db.collection("stats").doc("visits").get().then(function(d){var e=document.createElement("div");e.textContent="👁 عدد الزوار: "+(d.data().count||0);e.style.cssText="text-align:center;padding:14px;background:#071f38;color:#f2c14e;font-weight:bold";document.body.appendChild(e)})},1000);
 function esc(s){var d=document.createElement("div");d.textContent=s||"";return d.innerHTML}
 db.collection("announcements").orderBy("createdAt","desc").onSnapshot(function(q){var h="";
 q.forEach(function(doc){var a=doc.data();
