@@ -54,11 +54,11 @@ footer img{width:76px;height:76px;border-radius:50%;border:2px solid #f2c14e;bac
 footer a,footer label{display:block;color:#dbe6f2;margin:7px 0;cursor:pointer}
 footer h4{margin:18px 0 6px}
 .wa{position:fixed;bottom:16px;left:16px;width:54px;height:54px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;z-index:9}
-.opp{background:#fff;border:1px solid #eee;border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:0 2px 12px #0001}
-.opp h4{color:#0b2a4a;font-size:20px;margin:10px 0}
-.tag{display:inline-block;background:#eef4fb;color:#0b2a4a;padding:5px 14px;border-radius:20px;font-size:13px;margin:3px;font-weight:bold}
-.jour{display:inline-block;background:#fdf3d7;color:#8a6d00;padding:5px 14px;border-radius:20px;font-weight:bold;margin:8px 0}
-.join{display:block;background:#0b2a4a;color:#fff;text-align:center;padding:13px;border-radius:12px;font-weight:bold;margin-top:10px}
+.ad{background:#fff;border:1px solid #eee;border-radius:18px;overflow:hidden;margin-bottom:16px;box-shadow:0 2px 12px #0001}
+.ad img{width:100%;display:block;max-height:420px;object-fit:cover}
+.ad div{padding:18px}
+.ad h4{color:#0b2a4a;font-size:21px;margin:0 0 8px}
+.ad p{color:#444;white-space:pre-line}
 </style></head><body>
 <header><div class="logo"><img src="logo.png">
 <div><b>متن | MATN</b><span>للخدمات البحثية والأكاديمية</span></div></div>
@@ -67,7 +67,7 @@ footer h4{margin:18px 0 6px}
 <a href="#about" onclick="go('homePage')">من نحن</a>
 <a href="#services" onclick="go('homePage')">الخدمات ⌄</a>
 <span id="navSvc"></span>
-<a href="#opps" onclick="go('homePage')">الفرص البحثية الحالية</a>
+<a href="#ads" onclick="go('homePage')">الإعلانات</a>
 <a href="#blog" onclick="go('homePage')">المدونة</a>
 <a href="#faq" onclick="go('homePage')">الأسئلة الشائعة</a>
 <a href="#contact" onclick="go('homePage')">تواصل معنا</a>
@@ -106,12 +106,9 @@ footer h4{margin:18px 0 6px}
 <p>سواء كنت في بداية فكرتك أو في مرحلة النشر</p>
 <a class="btn y" href="https://wa.me/966500463405">تواصل عبر واتساب</a></div>
 
-<section id="opps"><p class="sub">فرص بحثية</p>
-<h3>الفرص البحثية الحالية</h3>
-<p style="text-align:center;color:#666">اختر الفرصة التي تتوافق مع تخصصك، ثم قدم طلب الانضمام للمشاركة في إعداد ونشر البحث العلمي.</p>
-<div id="oppList">جاري التحميل...</div>
-<p style="text-align:center"><b>لم تجد فرصة تناسب تخصصك؟</b><br>
-<a class="btn g" href="https://wa.me/966500463405">تواصل معنا واتساب</a></p></section>
+<section id="ads"><p class="sub">جديدنا</p>
+<h3>الإعلانات</h3>
+<div id="adList">جاري التحميل...</div></section>
 
 <section id="blog"><h3>المدونة</h3>
 <div class="card"><b>كيف تختار عنوان رسالتك؟</b><p>دليل عملي لاختيار عنوان قوي وقابل للبحث</p></div>
@@ -143,7 +140,7 @@ footer h4{margin:18px 0 6px}
 <h4>روابط سريعة</h4>
 <label data-p="homePage">الرئيسية</label>
 <a href="#about" onclick="go('homePage')">من نحن</a>
-<a href="#opps" onclick="go('homePage')">الفرص البحثية</a>
+<a href="#ads" onclick="go('homePage')">الإعلانات</a>
 <a href="#blog" onclick="go('homePage')">المدونة</a>
 <h4>خدماتنا</h4><span id="footSvc"></span>
 <h4>تواصل معنا</h4>
@@ -162,8 +159,8 @@ var S=[
 ["p2","🏅","النشر العلمي لبدل التميز","خدمة النشر العلمي للممارسين الصحيين لاستيفاء متطلبات بدل التميز، بفريق أكاديمي متخصص ومجلات محكمة معتمدة ومتابعة حتى النشر وسرية كاملة.",
 ["خبرة في الأبحاث الطبية والصحية","اختيار المجلة بعناية Scopus و Web of Science","مراجعة علمية متعددة المراحل","تواصل مستمر وشفاف وسرية كاملة","متابعة حتى النشر وصدور DOI","رحلة النشر: التواصل، تقييم الحالة، إعداد البحث، مراجعة علمية، اختيار المجلة، إرسال البحث، متابعة التحكيم، النشر","مناسبة للتمريض والأطباء والمختبرات والصيدلة والأسنان والأشعة والتخدير والعمليات والطوارئ والتعقيم والعلاج الطبيعي والإسعاف وإدارة الخدمات الصحية وجميع الممارسين الصحيين"],
 "الممارسون الصحيون الراغبون في استيفاء متطلبات بدل التميز.","احصل على استشارة مجانية",
-[["هل المجلة معتمدة؟","نختار مجلة محكمة مطابقة لمتطلبات جهتك، Scopus أو Web of Science."],["كيف أنضم إلى فرصة بحثية؟","اختر الفرصة من قسم الفرص البحثية الحالية في الرئيسية واضغط طلب الانضمام."],["هل بياناتي سرية؟","نعم، سرية كاملة."]],
-"لم تجد فرصة تناسب تخصصك؟"],
+[["هل المجلة معتمدة؟","نختار مجلة محكمة مطابقة لمتطلبات جهتك، Scopus أو Web of Science."],["كيف أتابع جديدكم؟","تابع قسم الإعلانات في الصفحة الرئيسية."],["هل بياناتي سرية؟","نعم، سرية كاملة."]],
+"هل تريد النشر لبدل التميز؟"],
 ["p3","📖","بحوث ورسائل ماجستير","نساعدك من اختيار الموضوع وحتى النسخة النهائية والمناقشة.",
 ["اختيار الموضوع وبناء مشكلة الدراسة","إعداد خطة البحث وعرضها على المشرف","كتابة الإطار النظري والدراسات السابقة","تصميم الاستبانة أو أداة جمع البيانات","التحليل الإحصائي وتفسير النتائج","كتابة جميع فصول الرسالة وتنسيقها","الدعم في مرحلة المناقشة"],
 "طلاب الماجستير في الجامعات السعودية والخليجية وجميع التخصصات.","ابدأ رسالتك بخطوة صحيحة",
@@ -244,30 +241,32 @@ else location.href="mailto:matn.research.ye@gmail.com?subject="+encodeURICompone
 firebase.initializeApp({apiKey:"AIzaSyDbYBnWiYTRscrJTVoVo4sl53bCfOqBRIM",authDomain:"qalam-academic.firebaseapp.com",projectId:"qalam-academic",storageBucket:"qalam-academic.firebasestorage.app",messagingSenderId:"408813785703",appId:"1:408813785703:web:76457d9712e33ebed23ac2"});
 var db=firebase.firestore(),au=firebase.auth();
 function esc(s){var d=document.createElement("div");d.textContent=s||"";return d.innerHTML}
-db.collection("ads").orderBy("createdAt","desc").onSnapshot(function(q){var h="";
+db.collection("announcements").orderBy("createdAt","desc").onSnapshot(function(q){var h="";
 q.forEach(function(doc){var a=doc.data();
-h+='<div class="opp"><span class="tag">'+esc(a.specialty)+'</span><span class="tag">'+esc(a.study)+'</span><h4>'+esc(a.title)+'</h4>';
+h+='<div class="ad">'+(a.image?'<img src="'+a.image+'">':"")+'<div><h4>'+esc(a.title)+'</h4>';
 if(a.body)h+="<p>"+esc(a.body)+"</p>";
-if(a.suitable)h+="<b>التخصصات المناسبة</b><div>✅ "+a.suitable.split("،").map(esc).join("<br>✅ ")+"</div>";
-if(a.journal)h+='<div>المجلة المستهدفة<br><span class="jour">🏅 '+esc(a.journal)+'</span></div>';
-h+='<a class="join" href="https://wa.me/966500463405?text='+encodeURIComponent("أرغب بطلب الانضمام إلى الفرصة البحثية: "+a.title)+'">طلب الانضمام ←</a>';
-if(au.currentUser)h+='<button onclick="delAd(\''+doc.id+'\')" style="width:100%;margin-top:8px;background:#c00;color:#fff;border:0;padding:10px;border-radius:10px">حذف الفرصة</button>';
-h+="</div>"});
-oppList.innerHTML=h||"<p style='text-align:center'>لا توجد فرص حالياً، تواصل معنا واتساب</p>";
-},function(e){oppList.innerHTML="خطأ فايربيس: "+e.message});
+if(au.currentUser)h+='<button onclick="delAd(\''+doc.id+'\')" style="width:100%;margin-top:12px;background:#c00;color:#fff;border:0;padding:10px;border-radius:10px">حذف الإعلان</button>';
+h+="</div></div>"});
+adList.innerHTML=h||"<p style='text-align:center'>لا توجد إعلانات حالياً</p>";
+},function(e){adList.innerHTML="خطأ فايربيس: "+e.message});
 var adm=document.createElement("div");
-adm.innerHTML='<button id="admBtn" style="position:fixed;bottom:84px;right:16px;z-index:99;background:#0b2a4a;color:#fff;border:0;padding:11px 15px;border-radius:20px;font-weight:bold">دخول الإدارة</button>'
+adm.innerHTML='<button id="admBtn" style="width:100%;margin-top:12px;background:#0b2a4a;color:#fff;border:0;padding:12px;border-radius:12px;font-weight:bold">دخول الإدارة</button>'
 +'<div id="admBox" style="display:none;position:fixed;inset:0;background:#0008;z-index:100;overflow:auto"><div style="background:#fff;margin:40px 16px;padding:20px;border-radius:16px">'
-+'<h3>إدارة الفرص البحثية</h3>'
++'<h3>نشر إعلان</h3>'
 +'<div id="loginBox"><input id="admEmail" placeholder="الإيميل"><input id="admPass" type="password" placeholder="كلمة السر"><button onclick="login()" style="width:100%;background:#0b2a4a;color:#fff;padding:12px;border:0;border-radius:10px">دخول</button></div>'
-+'<div id="postBox" style="display:none"><input id="adTitle" placeholder="عنوان الفرصة *"><input id="adSpec" placeholder="التخصص"><input id="adStudy" placeholder="نوع الدراسة"><input id="adSuit" placeholder="التخصصات المناسبة، افصل بفاصلة ،"><input id="adJour" placeholder="المجلة: Scopus (Q2)"><textarea id="adBody" rows="3" placeholder="وصف مختصر"></textarea><button onclick="postAd()" style="width:100%;background:#25D366;color:#fff;padding:12px;border:0;border-radius:10px">نشر الفرصة</button><button onclick="au.signOut()" style="width:100%;margin-top:8px;padding:10px;border:0;border-radius:10px">تسجيل خروج</button></div>'
++'<div id="postBox" style="display:none"><input id="adTitle" placeholder="عنوان الإعلان *"><input id="adImg" type="file" accept="image/*"><textarea id="adBody" rows="4" placeholder="نص الإعلان"></textarea><button onclick="postAd()" style="width:100%;background:#25D366;color:#fff;padding:12px;border:0;border-radius:10px">نشر الإعلان</button><button onclick="au.signOut()" style="width:100%;margin-top:8px;padding:10px;border:0;border-radius:10px">تسجيل خروج</button></div>'
 +'<button onclick="admBox.style.display=\'none\'" style="width:100%;margin-top:8px;padding:10px;border:0;border-radius:10px">إغلاق</button></div></div>';
-document.body.appendChild(adm);
+document.getElementById("ads").appendChild(adm);
 admBtn.onclick=function(){admBox.style.display="block"};
 function login(){au.signInWithEmailAndPassword(admEmail.value.trim(),admPass.value).catch(function(e){alert("خطأ الدخول: "+e.message)})}
-au.onAuthStateChanged(function(u){loginBox.style.display=u?"none":"block";postBox.style.display=u?"block":"none";admBtn.textContent=u?"➕ نشر فرصة":"دخول الإدارة"});
-function postAd(){if(!adTitle.value.trim()){alert("اكتب عنوان الفرصة");return}
-db.collection("ads").add({title:adTitle.value.trim(),specialty:adSpec.value.trim(),study:adStudy.value.trim(),suitable:adSuit.value.trim(),journal:adJour.value.trim(),body:adBody.value.trim(),createdAt:firebase.firestore.FieldValue.serverTimestamp()}).then(function(){admBox.style.display="none";alert("تم نشر الفرصة ✅")}).catch(function(e){alert("خطأ النشر: "+e.message)})}
-function delAd(id){if(confirm("حذف هذه الفرصة؟"))db.collection("ads").doc(id).delete()}
+au.onAuthStateChanged(function(u){loginBox.style.display=u?"none":"block";postBox.style.display=u?"block":"none";admBtn.textContent=u?"➕ نشر إعلان":"دخول الإدارة"});
+function saveAd(img){db.collection("announcements").add({title:adTitle.value.trim(),body:adBody.value.trim(),image:img||"",createdAt:firebase.firestore.FieldValue.serverTimestamp()}).then(function(){admBox.style.display="none";adTitle.value="";adBody.value="";adImg.value="";alert("تم نشر الإعلان ✅")}).catch(function(e){alert("خطأ النشر: "+e.message)})}
+function postAd(){if(!adTitle.value.trim()){alert("اكتب عنوان الإعلان");return}
+var f=adImg.files[0];if(!f){saveAd("");return}
+var r=new FileReader();r.onload=function(){var im=new Image();
+im.onload=function(){var c=document.createElement("canvas");var s=Math.min(1,900/im.width);
+c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+saveAd(c.toDataURL("image/jpeg",0.75))};im.src=r.result};r.readAsDataURL(f)}
+function delAd(id){if(confirm("حذف هذا الإعلان؟"))db.collection("announcements").doc(id).delete()}
 </script>
 </body></html>
